@@ -30,6 +30,14 @@
         "source": "url",
         "url": "git@github-syntek:Syntek-Dev/syntek-infra-plugin.git"
       }
+    },
+    {
+      "name": "syntek-docs",
+      "description": "Documentation plugin for company docs",
+      "source": {
+        "source": "url",
+        "url": "git@github-syntek:Syntek-Studio/syntek-doc-writer.git"
+      }
     }
   ]
 }
