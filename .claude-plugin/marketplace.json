@@ -32,7 +32,7 @@
       }
     },
     {
-      "name": "syntek-docs",
+      "name": "syntek-doc-writer",
       "description": "Documentation plugin for company docs",
       "source": {
         "source": "url",
